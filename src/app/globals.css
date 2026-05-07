@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+
+@custom-variant hover (&:hover);
+
+
+
+@theme {
+    --animate-wiggle: wiggle 2s ease-in-out infinite;
+    @keyframes wiggle {
+      0%,
+      100% {
+        transform: rotate(-3deg);
+      }
+      50% {
+        transform: rotate(3deg);
+      }
+    }
+  }
+
+
+  .custom-toast {
+    background-color: #333;
+    color: #871818;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+
+  .toastBody {
+    font-family: "Atlas Grotesk Web", Arial, Helvetica, sans-serif;
+    color: #10171D; /* #10171D */
+    font-size: 0.875rem !important;
+  }
+
+
+  .Toastify__toast {
+    font-size: 1.1em; /* Increase font size */
+    padding: 6px;   /* Increase padding */
+    width: 500px;
+    border-radius: 5px;
+ 
+     /* Set a minimum width */
+  }
