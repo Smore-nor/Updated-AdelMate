@@ -30,7 +30,7 @@ export const options: NextAuthOptions = {
 
                     const user2 = 
 
-                    {id: "2", name: "Shop2", password: "pass", email: "e@shop2.com", role: "Shop2"};
+                    {id: "2", name: "Linda12345", password: "Hayden", email: "lindaadelmann@gmail.com", role: "Linda Adelmann"};
 
                     const user3 = 
 

@@ -16,8 +16,8 @@ export default function CartProvider({children}: Props) {
             cartMode="checkout-session"
             stripe={process.env.NEXT_PUBLIC_TEST_STRIPE_PUBLISHABLE_KEY as string}
             currency={'USD'}
-            successUrl={'http://http://localhost:3000'}
-            cancelUrl={'http://http://localhost:3000'}
+            successUrl={'https://adelmate.com/thank-you'}
+            cancelUrl={'https://adelmate.com/cancel'}
             allowedCountries={['US', 'GB', 'CA']}
             billingAddressCollection={true}
         >
